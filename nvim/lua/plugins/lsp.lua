@@ -8,7 +8,7 @@ return {
     end,
   },
 
-  -- Buat koneksi Mason & LSP 
+  -- Buat koneksi Mason & LSP
   {
     "williamboman/mason-lspconfig.nvim",
     dependencies = { "mason.nvim" },
@@ -24,7 +24,7 @@ return {
     end,
   },
 
-  -- Konfigurasi LSP 
+  -- Konfigurasi LSP
   {
     "neovim/nvim-lspconfig",
     lazy = false,
@@ -44,7 +44,7 @@ return {
       })
       vim.lsp.config("lua_ls", {
         capabilities = capabilities,
-        setting = {
+        settings = {
           lua = {
             runtime = {
               version = "LuaJIT",

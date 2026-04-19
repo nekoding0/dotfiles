@@ -7,6 +7,7 @@ keymap("n", "<leader>w", ":w<CR>")
 keymap("n", "<leader>q", ":q<CR>")
 keymap("n", "<c-_>", "gcc", { remap = true })
 keymap("v", "<c-_>", "gcc", { remap = true })
+keymap("n", "<leader>nh", ":nohl<CR>")
 
 -- JK Escape
 keymap("i", "jk", function ()
@@ -42,6 +43,7 @@ end, { expr = true })
 keymap("n", "K", vim.lsp.buf.hover)
 keymap("n", "gd", vim.lsp.buf.definition)
 keymap("n", "<leader>rn", vim.lsp.buf.rename)
+keymap("n", "<leader>D", "<cmd>Telescope diagnostics bufnr=0<CR>")
 
 -- Neotree
 keymap("n", "<leader>e", ":Neotree toggle<CR>", { silent = true })
@@ -49,9 +51,8 @@ keymap("n", "<leader>o", ":Neotree focus<CR>", { silent = true })
 keymap("n", "<leader>g", ":Neotree git_status<CR>", { silent = true })
 keymap("n", "<leader>w", "<C-w>w", { silent = true })
 
--- Navigasi antar window
-keymap("n", "<C-h>", "<C-w>h", { silent = true })
-keymap("n", "<C-l>", "<C-w>l", { silent = true })
-keymap("n", "<C-j>", "<C-w>j", { silent = true })
-keymap("n", "<C-k>", "<C-w>k", { silent = true })
+-- Navigasi antar tab
+keymap("n", "<leader>tn", "<cmd>tabn<CR>", { silent = true })
+keymap("n", "<leader>tp", "<cmd>tabp<CR>", { silent = true })
+
 

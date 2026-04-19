@@ -31,7 +31,7 @@ return {
 
       lualine.setup({
         options = {
-          theme = "catppuccin",
+          theme = "auto",
           section_separators = { left = "", right = "" },
           component_separators = { left = "│", right = "│" },
           globalstatus = true,
@@ -86,8 +86,20 @@ return {
 
 	{
 		"akinsho/bufferline.nvim",
+    dependencies = { "nvim-tree/nvim-web-devicons" },
+    version = "*",
 		config = function()
-			require("bufferline").setup()
+			require("bufferline").setup({
+        options = {
+          mode = "buffers",
+          numbers = "none",
+          diagnostics = "nvim_lsp",
+          separators_style = "slant",
+          show_buffer_close_icons = false,
+          show_close_icon = false,
+          always_show_bufferline = true,
+        },
+      })
 		end,
 	},
 

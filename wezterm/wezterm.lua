@@ -1,5 +1,4 @@
 local wezterm = require("wezterm")
-
 return {
   -- Font
   font = wezterm.font_with_fallback({
@@ -17,7 +16,7 @@ return {
   window_decorations = "RESIZE",
 
   -- Cursor Shape
-  default_cursor_style = "BlinkingBlock",
+  default_cursor_style = "BlinkingUnderline",
   cursor_blink_rate = 500,
 
   -- Tabs Configuration
@@ -35,7 +34,4 @@ return {
   -- Performance
   max_fps = 60,
 
-  -- Scrollbar
-  scrollback_lines = 5000,
-  hide_scrollbars = true,
 }
